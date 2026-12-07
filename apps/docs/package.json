@@ -10,7 +10,7 @@
     "type-check": "astro check"
   },
   "dependencies": {
-    "@astrojs/starlight": "^0.43.1",
+    "@astrojs/starlight": "^0.43.2",
     "@iso-safety-signs/core": "workspace:*",
     "astro": "^7.4.13"
   }
